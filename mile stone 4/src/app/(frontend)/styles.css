@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-display: "Manrope", system-ui, sans-serif;
+  --color-ink: #17192b;
+  --color-muted: #555c72;
+  --color-accent: #5343d3;
+  --color-line: #e6e7f0;
+}
+
+@layer base {
+  :where(button, select, input, textarea, a, summary):focus-visible {
+    outline: 2px solid #7666f0;
+    outline-offset: 3px;
+  }
+  button:not(:disabled) { cursor: pointer; }
+}
+
+@media print {
+  @page { size: A4; margin: 16mm; }
+  #evaluation-app { display: none !important; }
+  #report-print { display: block !important; }
+  #report-print { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  #report-print h2, #report-print h3 { break-after: avoid; }
+}
+
+.figma-custom-code-fragment {
+  display: contents;
+}
+
+.figma-bypass-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 2147483647;
+  transform: translateY(-150%);
+  border-radius: 6px;
+  background: #111827;
+  color: #fff;
+  padding: 8px 12px;
+  font: 600 14px/1.2 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.figma-bypass-link:focus {
+  transform: translateY(0);
+}

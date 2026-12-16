@@ -1,0 +1,5 @@
+question,response,model,reference
+"Which planet is closest to the Sun and how long does it take to orbit?","Mercury is the closest planet to the Sun. Mercury orbits the Sun in about 88 Earth days.",Atlas Assist,
+"What is the purpose of WCAG and what are its four principles?","WCAG provides guidelines for making web content accessible.",Atlas Assist,
+"How much of Earth does the ocean cover and what is the largest ocean basin?","The ocean covers about 81 percent of Earth’s surface. The Pacific Ocean is the largest ocean basin.",Atlas Assist,
+"What is evaporation and what is condensation?","Evaporation changes liquid water into water vapor. Condensation changes water vapor into liquid water. Both processes require a temperature of exactly 15 degrees.",Atlas Assist,
